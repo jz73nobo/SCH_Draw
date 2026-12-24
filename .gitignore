@@ -1,0 +1,15 @@
+# Altium Designer 自动生成的备份历史
+History/
+
+# Altium 自动生成的预览文件
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
+*.SchLibPreview
+*.PcbLibPreview
+
+# Altium 自动生成的项目结构索引
+*.PrjPcbStructure
+
+# Claude Code 工具目录
+.claude/
